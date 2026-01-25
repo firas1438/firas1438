@@ -2,12 +2,15 @@
 
 ## About Me
 
-I'm a software engineering student at the **Higher Institute of Informatics and Mathematics of Monastir**, passionate about building impactful technology and continuously expanding my knowledge. I enjoy full-stack development, working on real-world projects, and staying up to date with modern frameworks and tools.
+I'm a software engineering student at the **Higher Institute of Informatics and Mathematics of Monastir**, passionate about building impactful technology and continuously expanding my knowledge. I enjoy developing software solutions, working on real-world projects, and staying up to date with modern frameworks and tools.
 
-- Currently focused on **Full-Stack Web** and **Mobile App Development**, with a strong interest in **AI Integration**
-- Learning more about **AI Technologies** and **Cloud Tools**
+- Currently focused on **Full-Stack Web Development**, with a strong interest in **AI Integration**
+- Actively learning more about **Cloud Technologies** and **DevOps**
 - Interested in internships, freelance opportunities, and open-source collaboration
 - Open to sharing and gaining knowledge through meaningful connections
+
+Visit my personal portfolio here: https://firasbenali.vercel.app/
+
 
 ## Tech Stack
 
