@@ -1,22 +1,16 @@
-<img src="https://i.imgur.com/FmxZnZ8.png" alt="Profile banner" />
+<img src="https://i.imgur.com/t06W812.png" alt="Profile banner" />
 
 ## About Me
 
-I'm a software engineering student at the **Higher Institute of Informatics and Mathematics of Monastir**, passionate about building impactful technology and continuously expanding my knowledge. I enjoy developing software solutions, working on real-world projects, and staying up to date with modern frameworks and tools.
+I'm a Software Engineering Student at the **Higher Institute of Informatics and Mathematics of Monastir**, passionate about building software, exploring modern technologies, and understanding the systems behind them. I enjoy learning through hands-on projects, applying good software engineering practices, and finding ways to integrate AI into practical solutions.
 
-- Currently focused on **Full-Stack Web Development**, with a strong interest in **AI Integration**
-- Actively learning more about **Cloud Technologies** and **DevOps**
-- Interested in internships, freelance opportunities, and open-source collaboration
-- Open to sharing and gaining knowledge through meaningful connections
+- Particularly interested in **Cloud Computing, DevOps, and Infrastructure**
+- Passionate about **Software Development**, System Design, and Software Engineering Practices
+- Enjoy exploring **Applied AI** and integrating AI capabilities into my projects
+- Currently seeking a **PFE internship** to apply my skills and gain practical experience
 
-Visit my personal portfolio here: https://firasbenali.vercel.app/
+Visit my personal portfolio here: https://firas1438.github.io/Portfolio/
 
-
-## Tech Stack
-
-<p align="left">
-  <img src="https://skillicons.dev/icons?i=html,css,js,ts,java,python,react,nextjs,tailwind,nodejs,express,mysql,mongodb,redis,postman,git,androidstudio" alt="Skills" />
-</p>
 
 ## Connect with Me
 
@@ -27,4 +21,4 @@ Visit my personal portfolio here: https://firasbenali.vercel.app/
 </p>
 
 
-Thank you for visiting my profile. I'm actively working on new projects and always open to opportunities to grow and collaborate.
+Thanks for visiting my profile! Feel free to connect with me.
